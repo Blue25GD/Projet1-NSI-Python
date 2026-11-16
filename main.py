@@ -64,8 +64,7 @@ def menu_logic():
             save_registry()
         case "2":
             read_from_reg()
-        case _:
-            print("Commande inconnue")
+        case _: print("Commande inconnue")
 
 
 if __name__ == "__main__":
